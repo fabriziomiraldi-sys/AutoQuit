@@ -1,5 +1,6 @@
 # AutoQuit
-Lightweight, battery-friendly macOS utility that automatically quits windowless apps after 5–10 minutes (or instantly with ⌃⌥C) while protecting menu bar and background tools.
+Lightweight, battery-friendly utility for macOS and Windows that automatically quits windowless apps, monitors background RAM, and protects system tools.
+
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/13b975f9-7dbb-4683-b676-c20e43fcd5bd" /> <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/c3775a50-a170-4239-9360-28555d33ec47" />
 
